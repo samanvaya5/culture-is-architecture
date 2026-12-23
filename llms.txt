@@ -1,0 +1,26 @@
+# Culture Is Architecture
+
+> Memory is fact retrieval. Culture is the shape of what comes next. A one-page CULTURE.md gives a coding agent the shared vocabulary, flows, and expectations of a project, so each session stops starting as a stranger.
+
+Everything here is plain text: the essay, the field notes, the mechanism, a template, a filled example, and a drop-in skill. If you are an agent, read AGENTS.md first. If you want to build a file, read skills/culture/SKILL.md.
+
+## Start here
+
+- [README.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/README.md): the front door. The claim, the proof, and a three-step try, under 1,100 words.
+- [MECHANISM.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/MECHANISM.md): the operating model. Three layers (vocabulary, flows, expectations) and the loop: inject, practice, extract, compress, repeat.
+- [culture.template.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/culture.template.md): copy to your project root as CULTURE.md and fill it.
+- [examples/CULTURE.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/examples/CULTURE.md): one filled CULTURE.md to compare against.
+- [skills/culture/SKILL.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/skills/culture/SKILL.md): drop-in agent skill. Builds a CULTURE.md from a user's session transcripts and makes an agent read it at session start.
+- [AGENTS.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/AGENTS.md): read order and rules for a coding agent visiting this repo.
+
+## The argument
+
+- [ESSAY.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/ESSAY.md): the full essay. Why recaps, narrative agents, historians, and cartographers all hit the same ceiling.
+- [FIELD-NOTES.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/FIELD-NOTES.md): the month behind it. Dates, attempts, numbers, what failed.
+- [sources/](https://github.com/samanvaya5/culture-is-architecture/tree/main/sources): the research digests the claims rest on (predictive processing, Schein, Dreyfus, Thinking Through Other Minds), labelled with where they came from.
+
+## Optional
+
+- [PROVENANCE.md](https://github.com/samanvaya5/culture-is-architecture/blob/main/PROVENANCE.md): what was human, what was machine, and how the prose was produced.
+- [LICENSE](https://github.com/samanvaya5/culture-is-architecture/blob/main/LICENSE): MIT, 2026 Samanvaya Yagsen.
+- [assets/hero.svg](https://github.com/samanvaya5/culture-is-architecture/blob/main/assets/hero.svg): the thesis diagram used at the top of the README.

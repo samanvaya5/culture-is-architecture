@@ -12,8 +12,8 @@ This document records, honestly, what was human and what was machine in the prod
 
 - **This draft.** The README essay, the X thread, and this provenance file were authored by an AI assistant (me) working from his session and the research artifacts. The prose — sentence order, sectioning, the specific phrasings — is mine, assembled in his voice per his documented thinking-style protocol.
 - **The Vocabulary / Flows / Expectations triad.** Synthesis, not his prompts. Only "vocabulary" is his word and appears directly in the session; "flows" and "expectations" are inferred — partly from the session, partly from adjacent research — and were named by me. Read the triad as machine synthesis layered on his idea, not as his exact words.
-- **The editing.** Selection of which sources to carry into `docs/`, which claims to foreground, and the light edits to the source digests for a cold reader (expanding acronyms, replacing internal product names with generic patterns) were done by me.
-- **The research digests in `docs/`** are lightly-edited copies of research notes originally produced by his own dispatched research agents (web search, code/repository search, and corpus analysis) — so those are *his agents'* synthesis of external sources, re-shaped here only for reader clarity.
+- **The editing.** Selection of which sources to carry into `sources/`, which claims to foreground, and the light edits to the source digests for a cold reader (expanding acronyms, replacing internal product names with generic patterns) were done by me.
+- **The research digests in `sources/`** are lightly-edited copies of research notes originally produced by his own dispatched research agents (web search, code/repository search, and corpus analysis) — so those are *his agents'* synthesis of external sources, re-shaped here only for reader clarity.
 
 ## The method
 

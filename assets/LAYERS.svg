@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="744" viewBox="0 0 1200 744" role="img" aria-labelledby="layersTitle layersDesc">
+  <title id="layersTitle">Three layers, not one: vocabulary, flows, expectations.</title>
+  <desc id="layersDesc">Culture decomposes into three layers. Vocabulary: the words that mean something here. Flows: how work moves. Expectations: what a session is before it starts — the invisible layer.</desc>
+
+  <defs>
+    <style>
+      .kicker { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; font-weight: 600; letter-spacing: 3.2px; fill: #72869D; }
+      .h1 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 600; letter-spacing: -1.1px; }
+      .sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 400; fill: #8FA2B6; letter-spacing: -0.1px; }
+      .num { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; font-weight: 600; letter-spacing: 1.4px; }
+      .lname { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 30px; font-weight: 600; letter-spacing: -0.4px; fill: #F2F6FA; }
+      .ldesc { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 400; fill: #A2B3C6; letter-spacing: -0.1px; }
+      .ltag { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 14px; font-weight: 600; letter-spacing: 2.2px; }
+      .foot { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 400; fill: #8FA2B6; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="744" rx="22" fill="#0A1118"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="742.5" rx="21.25" fill="none" stroke="#1C2836" stroke-width="1.5"/>
+
+  <!-- header -->
+  <rect x="64" y="47" width="4" height="17" rx="2" fill="#FBBF24"/>
+  <text x="80" y="62" class="kicker">THE LAYERS</text>
+  <text x="1136" y="62" class="kicker" text-anchor="end" fill="#5D7087" style="letter-spacing:3px">CULTURE IS ARCHITECTURE</text>
+
+  <text x="64" y="136" class="h1" xml:space="preserve"><tspan fill="#F6FAFD">Three layers, </tspan><tspan fill="#FBBF24">not one.</tspan></text>
+  <text x="64" y="182" class="sub">Each layer is harder to write down than the one above it.</text>
+
+  <line x1="64" y1="208" x2="1136" y2="208" stroke="#1B2735" stroke-width="1"/>
+  <line x1="64" y1="208" x2="150" y2="208" stroke="#FBBF24" stroke-width="2"/>
+
+  <!-- layer 1: vocabulary -->
+  <rect x="64" y="232" width="1072" height="122" rx="18" fill="#FBBF2408" stroke="#FBBF243B" stroke-width="1.5"/>
+  <text x="96" y="298" class="num" fill="#C89D45" opacity="0.75">01</text>
+  <text x="150" y="286" class="lname">vocabulary</text>
+  <text x="150" y="324" class="ldesc">The words that mean something here — “focus room”, “don’t one-shot it”.</text>
+  <text x="1104" y="299" class="ltag" text-anchor="end" fill="#C89D45" opacity="0.8">SAID</text>
+
+  <!-- layer 2: flows -->
+  <rect x="64" y="368" width="1072" height="122" rx="18" fill="#FBBF2411" stroke="#FBBF2461" stroke-width="1.5"/>
+  <text x="96" y="434" class="num" fill="#D0A348" opacity="0.8">02</text>
+  <text x="150" y="422" class="lname">flows</text>
+  <text x="150" y="460" class="ldesc">How work moves — which agent gets dispatched, what “done” means.</text>
+  <text x="1104" y="435" class="ltag" text-anchor="end" fill="#D0A348" opacity="0.85">DONE</text>
+
+  <!-- layer 3: expectations -->
+  <rect x="64" y="504" width="1072" height="122" rx="18" fill="#FBBF241C" stroke="#FBBF24D9" stroke-width="1.5"/>
+  <text x="96" y="570" class="num" fill="#E6B855">03</text>
+  <text x="150" y="558" class="lname" fill="#FFFFFF">expectations</text>
+  <text x="150" y="596" class="ldesc" fill="#BCC9D8">What a session is before it starts — the invisible layer.</text>
+  <text x="1104" y="571" class="ltag" text-anchor="end" fill="#E8C377">ASSUMED</text>
+
+  <!-- footer -->
+  <line x1="64" y1="654" x2="1136" y2="654" stroke="#1B2735" stroke-width="1"/>
+  <rect x="64" y="675" width="4" height="20" rx="2" fill="#FBBF24"/>
+  <text x="82" y="692" class="foot" xml:space="preserve">The invisible layer runs the place — <tspan fill="#C3D0DE">it is invisible because it works.</tspan></text>
+</svg>

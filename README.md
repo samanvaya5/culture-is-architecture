@@ -1,79 +1,89 @@
 # Culture Is Architecture
 
-## The stranger problem
+**Your agent doesn't need more memory. It needs a culture.**
 
-Every session starts as a stranger. Not the human — the agent.
+![Memory is fact retrieval. Culture is the shape of what comes next.](assets/hero.svg)
 
-The human walks in already carrying thirty days of context: what we built, what we abandoned, what "focus room" means, which agent to dispatch for which problem, what "done" actually means. The agent walks in carrying nothing. It has to re-derive all of it, from the first message. And the human brain doesn't tolerate this. It expects a colleague — someone who already knows the vocabulary and what you're going to say before you say it.
+This repo is the argument, the field notes, and the working pieces from a month spent getting one thing wrong: an agent starts every session as a stranger, and I kept treating that as a memory problem. The [essay](ESSAY.md) has the thinking; the template and the skill are what you run. It's for people who run agents on the same work every day, and are tired of re-explaining the room.
 
-When that expectation breaks, the trust boundary breaks. The brain stops throwing its random ideas at you, because it no longer knows if you'll catch them. This is the cold-start problem. Here is how we spent a month getting it wrong before we got it right.
-
-## We tried memory first
-
-We tried everything that looked like an answer. Recaps. A narrative agent. A cognitive cartographer. A narrative historian.
-
-Each one hit a ceiling. Not because they were bad. Because they were the same thing wearing different paint: they were all memory. The recap tells you *what happened*. The narrative tells you *what the arc was*. The historian tells you *what was produced on which day*.
-
-None of them tells you *what comes next*.
-
-## Memory is not culture
-
-Here is the raze. The problem is not memory. The problem is that we were treating "knowing the past" as if it were "knowing how to be here."
-
-A colleague doesn't retrieve facts about your shared history. A colleague *predicts* — which idea you're circling, which corner you'll cut, what a phrase means inside this one working relationship. Because they share the same priors.
-
-That is culture. And culture is not memory.
+## The idea
 
 **Memory is fact retrieval. Culture is the shape of what comes next.**
 
-## It's not a principle
+Every session starts as a stranger. You walk in with a month of context. The agent walks in with nothing and re-derives it from the first message.
 
-When I first said "culture," everyone reached for the wrong tool. They tried to write it down as principles. Norms. Rules. A constitution for the system.
+I tried everything that looked like an answer. Each one hit the same ceiling: it could tell me what happened, not what comes next.
 
-No. Humans don't remember principles. That is the whole point. You don't consult culture — you *are* it. It's not a rule you follow; it's a prior that makes one response feel natural and another feel wrong, before you've decided anything.
+Culture is the priors that make one response feel natural and another feel wrong: the vocabulary, the flows, what "done" means. You don't consult it. It's already doing the work.
 
-The science backs this up. Predictive processing says the brain is a prediction engine, and culture is the shared set of its expectations. *Thinking Through Other Minds* (Veissière, Constant, Ramstead, Friston, Kirmayer) put it cleanly — the primary regularity a human learns from is not the physical world, it is *other people's expectations*. And shared expectations make interaction cheap.
+You can't prescribe it, and a stateless agent has nothing to grow it from. So you inject, practice, extract, compress, repeat. Injection is the bootloader, not the product.
 
-Schein says the same thing from the organizational side. Three levels: artifacts (visible), espoused values (stated), basic underlying assumptions (invisible). The invisible level runs the place, and it's invisible *because it works* — assumptions that work drop out of awareness, and you only notice your own culture when you meet a different one.
+## What's here
 
-An agent that starts as a stranger has artifacts and espoused values. What it is missing is the third level — the shape of the response, the felt sense of what is "called for."
+| File | What | Time |
+|---|---|---|
+| [ESSAY.md](ESSAY.md) | The full argument: the stranger problem, why memory was the wrong answer, Dreyfus, stigmergy | 8 min |
+| [FIELD-NOTES.md](FIELD-NOTES.md) | The month it came from: dates, attempts, numbers | 7 min |
+| [MECHANISM.md](MECHANISM.md) | Vocabulary, flows, expectations: the spec and the loop | 6 min |
+| [culture.template.md](culture.template.md) | Copy this into your repo and fill it in | 2 min |
+| [examples/CULTURE.md](examples/CULTURE.md) | One filled example | 2 min |
+| [skills/culture/SKILL.md](skills/culture/SKILL.md) | Builds CULTURE.md from your transcripts and loads it at session start | 7 min |
+| [AGENTS.md](AGENTS.md) | Instructions for an agent visiting this repo | 1 min |
+| [llms.txt](llms.txt) | Machine-readable index | 1 min |
+| [sources/](sources/) | The research digests behind the essay, with links to the papers | 10 min |
+| [PROVENANCE.md](PROVENANCE.md) | What was mine and what was the machine's | 2 min |
 
-## The paradox that isn't
+## Try it in 5 minutes
 
-So you hit the obvious objection. Culture has to be emergent — you can't prescribe it. But a stateless agent has nothing to emerge *from* — you have to inject something at session start. Emergent versus injected. It looks like a contradiction.
+You need a project you already work in with an agent, and recent sessions to build from.
 
-It isn't. Dreyfus solved this for humans in the 1980s. Skill acquisition runs five stages — novice, advanced beginner, competent, proficient, expert. The novice *starts with rules*. The expert *drops them*. You cannot skip the novice stage; the rules are scaffolding, not the destination.
+1. Copy the template into your project and fill it in.
 
-So the cycle is: **inject → practice → extract → compress → repeat.** Inject priors, not rules. Practice against real sessions. Extract what worked. Compress it — make it denser, not larger. Repeat until the priors are so reliable they drop out of awareness and the injection shrinks toward nothing.
+   ```bash
+   git clone https://github.com/samanvaya5/culture-is-architecture.git /tmp/culture
+   cp /tmp/culture/culture.template.md ./CULTURE.md
+   ```
 
-That is how a stateless system arrives at culture. Injection is the bootloader, not the product.
+   Write your words, your flows, what "done" means. `examples/CULTURE.md` is one filled in.
 
-## Three layers, not one
+2. Put the skill where your agent reads it. For Claude Code, run this. For Codex or another harness that reads `AGENTS.md`, copy the folder into your project at `skills/culture/` and add the trigger line from `SKILL.md` to `AGENTS.md` instead.
 
-If culture is the shape of what comes next, what does it decompose into? Three operational layers. "Vocabulary" was already my word; "flows" and "expectations" are me naming the rest.
+   ```bash
+   mkdir -p .claude/skills/culture
+   cp /tmp/culture/skills/culture/SKILL.md .claude/skills/culture/SKILL.md
+   ```
 
-**Vocabulary** — not English words. Working words. The phrases that mean something specific *here*: "focus room," "send a coding agent," "don't one-shot it." You cannot write these as definitions; they carry meaning only in use, the way two engineers say "split" and both know which split.
+3. Start a new session and paste this:
 
-**Flows** — how work moves. Which agent gets dispatched for what. What "done" means and what it doesn't. The shape of the expedition, not the map.
+   ```text
+   Read CULTURE.md first. Then: <a task you have done before>
+   ```
 
-**Expectations** — the priors. What a session *is* before it starts. What is obvious. What is a violation. This is the invisible layer, the one Schein would call the basic assumptions, and the one no amount of recap has ever captured.
+   Watch whether the agent asks what your words mean. When it gets one wrong, fix the line in `CULTURE.md`, not the prompt.
 
-## Stigmergy: the coordination layer
+## What I tried that didn't work
 
-There is a second reason culture beats memory, and it is about *how* culture gets written down — a layer folded in later, once the coordination mechanism was clear.
+Recaps. A narrative agent. A cognitive cartographer. A narrative historian. None worked, and all were the same thing wearing different paint.
+The dates, the attempts, and the numbers are in [FIELD-NOTES.md](FIELD-NOTES.md).
 
-We kept trying to coordinate agents by messaging — agent A tells agent B, who tells agent C. Every hop is a lossy re-summarization under token pressure. Chain three handoffs and you are playing telephone with your own architecture.
+## Sources
 
-Culture doesn't coordinate that way. It coordinates through the shared environment. Ants don't message each other — they leave pheromones, and the next ant reads the environment and acts. This is stigmergy: coordination by modifying shared state. A blackboard, not a phone tree. When you write the culture into the environment, the next session reads the original, not a summary of a summary — and the "who needs to know this?" routing decision disappears, because publishing and routing become the same act.
+The papers and digests behind the essay: [sources/](sources/).
 
-## What it enables
+## Who made this
 
-An agent that does not land as a stranger. A session that starts with the colleague already in the room. Not because we loaded a bigger recap, but because the environment now *predicts* the human the way a colleague does, before the first message.
+I'm Samanvay. I build with agents and write down what I find. [X: @SamanvayaY](https://x.com/SamanvayaY).
 
-## Why now
+## What's missing
 
-The field spent a year routing agents: orchestrators, message-passing. And a new paper — "Behavior is Not Enough" (arXiv 2609.26481) — just proved the thing everyone was dancing around. *Social norms cannot be identified from behavior alone.* The same cooperative equilibrium can reflect shared expectations, strategic incentives, or blind imitation — yet the entire coordination discourse treats behavioral convergence as proof of norm emergence. It is routing wearing a social mask.
+- The test is whether a new session answers like a colleague. That's a judgment: no baseline, no counterfactual, no score.
+- How small can the file get before it stops working? No procedure finds the floor.
+- "Denser, not larger" is a direction, not a method. No metric exists.
+- Who prunes a line that stopped being true? No owner, no expiry check.
+- Built in one workspace, one person, a handful of agents. Whether it ports is untested.
 
-Coordination is a social layer, not a routing layer. And nobody is building it. That is the open lane.
+Open an issue if you try it and it fails, or if one of these already has an answer. Failed attempts are as useful as successes.
 
-See `docs/` for the sources and the mechanism.
+## License
+
+[MIT](LICENSE).

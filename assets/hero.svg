@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="752" viewBox="0 0 1200 752" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Memory retrieves the past. Culture predicts what comes next.</title>
+  <desc id="heroDesc">Two panels. Memory retrieves the past — facts, recaps, summaries: a lookup. Culture predicts what comes next from shared priors, in three layers: vocabulary, flows, expectations.</desc>
+
+  <defs>
+    <style>
+      .kicker { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; font-weight: 600; letter-spacing: 3.2px; fill: #72869D; }
+      .h1 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 48px; font-weight: 600; letter-spacing: -1.1px; }
+      .ph { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; font-weight: 600; letter-spacing: 3.2px; }
+      .plabel { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; font-weight: 600; letter-spacing: 2.4px; fill: #6C8097; }
+      .h2 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 34px; font-weight: 600; letter-spacing: -0.6px; }
+      .chip { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 500; fill: #C9D6E5; }
+      .anno { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 15px; font-weight: 500; letter-spacing: 1.7px; fill: #6E839A; }
+      .layer { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 24px; font-weight: 500; letter-spacing: -0.2px; fill: #DFE8F2; }
+      .micro { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; font-weight: 500; letter-spacing: 0.5px; }
+      .tag { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace; font-size: 16px; font-weight: 600; letter-spacing: 2.6px; }
+    </style>
+  </defs>
+
+  <!-- card -->
+  <rect x="0" y="0" width="1200" height="752" rx="22" fill="#0A1118"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="750.5" rx="21.25" fill="none" stroke="#1C2836" stroke-width="1.5"/>
+
+  <!-- header -->
+  <rect x="64" y="47" width="4" height="17" rx="2" fill="#FBBF24"/>
+  <text x="80" y="62" class="kicker">THE THESIS</text>
+  <text x="1136" y="62" class="kicker" text-anchor="end" fill="#5D7087" style="letter-spacing:3px">CULTURE IS ARCHITECTURE</text>
+
+  <text x="64" y="136" class="h1" xml:space="preserve"><tspan fill="#A9BACA" font-weight="500">Memory </tspan><tspan fill="#8598AD" font-weight="500">retrieves the past.</tspan></text>
+  <text x="64" y="196" class="h1" xml:space="preserve"><tspan fill="#FBBF24">Culture </tspan><tspan fill="#F6FAFD">predicts what comes next.</tspan></text>
+
+  <line x1="64" y1="234" x2="1136" y2="234" stroke="#1B2735" stroke-width="1"/>
+  <line x1="64" y1="234" x2="150" y2="234" stroke="#FBBF24" stroke-width="2"/>
+
+  <!-- seam -->
+  <line x1="600" y1="300" x2="600" y2="654" stroke="#1F2C3B" stroke-width="1.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+
+  <!-- ============ MEMORY ============ -->
+  <rect x="64" y="258" width="516" height="438" rx="18" fill="#0F1724" stroke="#243247" stroke-width="1.5"/>
+
+  <rect x="96" y="291" width="9" height="9" rx="2" fill="#596E86"/>
+  <text x="116" y="305" class="ph" fill="#93A7BB">MEMORY</text>
+  <text x="548" y="304" class="plabel" text-anchor="end">RECORDS</text>
+
+  <text x="96" y="365" class="h2" fill="#E5EDF6">Retrieves the past</text>
+
+  <g>
+    <rect x="96" y="397" width="143" height="56" rx="14" fill="#0B131F" stroke="#24344C" stroke-width="1.5"/>
+    <rect x="251" y="397" width="143" height="56" rx="14" fill="#0B131F" stroke="#24344C" stroke-width="1.5"/>
+    <rect x="406" y="397" width="142" height="56" rx="14" fill="#0B131F" stroke="#24344C" stroke-width="1.5"/>
+    <text x="167.5" y="433" class="chip" text-anchor="middle">facts</text>
+    <text x="322.5" y="433" class="chip" text-anchor="middle">recaps</text>
+    <text x="477" y="433" class="chip" text-anchor="middle">summaries</text>
+  </g>
+
+  <!-- retrieval: now, reached back to the past -->
+  <text x="96" y="551" class="anno">THE PAST</text>
+  <text x="548" y="551" class="anno" text-anchor="end" fill="#A8B9CB">NOW</text>
+  <g stroke="#3F546C" stroke-width="1.5" stroke-linecap="round">
+    <line x1="452" y1="571" x2="452" y2="585" opacity="0.85"/>
+    <line x1="356" y1="571" x2="356" y2="585" opacity="0.65"/>
+    <line x1="260" y1="571" x2="260" y2="585" opacity="0.45"/>
+    <line x1="164" y1="571" x2="164" y2="585" opacity="0.32"/>
+  </g>
+  <line x1="104" y1="578" x2="548" y2="578" stroke="#37485D" stroke-width="2" stroke-linecap="round"/>
+  <path d="M128 566 L104 578 L128 590" fill="none" stroke="#7C91A8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="548" cy="578" r="5.5" fill="#E4ECF5"/>
+
+  <line x1="96" y1="636" x2="548" y2="636" stroke="#1D2B3B" stroke-width="1"/>
+  <rect x="96" y="657" width="8" height="8" rx="2" fill="#5A6E86"/>
+  <text x="114" y="666" class="tag" fill="#9CAEBF">A LOOKUP</text>
+
+  <!-- ============ CULTURE ============ -->
+  <rect x="620" y="258" width="516" height="438" rx="18" fill="#101725" stroke="#3B3324" stroke-width="1.5"/>
+
+  <rect x="652" y="291" width="9" height="9" rx="2" fill="#FBBF24"/>
+  <text x="672" y="305" class="ph" fill="#FBBF24">CULTURE</text>
+  <text x="1104" y="304" class="plabel" text-anchor="end">THREE LAYERS</text>
+
+  <text x="652" y="365" class="h2" fill="#F9FBFE">Predicts what comes next</text>
+
+  <g>
+    <rect x="652" y="397" width="452" height="58" rx="14" fill="#FBBF240B" stroke="#FBBF2447" stroke-width="1.5"/>
+    <rect x="652" y="467" width="452" height="58" rx="14" fill="#FBBF2412" stroke="#FBBF2470" stroke-width="1.5"/>
+    <rect x="652" y="537" width="452" height="58" rx="14" fill="#FBBF241F" stroke="#FBBF24E6" stroke-width="1.5"/>
+    <text x="680" y="434" class="layer">vocabulary</text>
+    <text x="680" y="504" class="layer">flows</text>
+    <text x="680" y="574" class="layer" fill="#FFFFFF">expectations</text>
+    <text x="1076" y="573" class="micro" text-anchor="end" fill="#E8C377" opacity="0.9">the invisible layer</text>
+  </g>
+
+  <line x1="652" y1="636" x2="1104" y2="636" stroke="#2A2A25" stroke-width="1"/>
+  <rect x="652" y="657" width="8" height="8" rx="2" fill="#FBBF24"/>
+  <text x="670" y="666" class="tag" fill="#FBBF24">SHARED PRIORS</text>
+</svg>
